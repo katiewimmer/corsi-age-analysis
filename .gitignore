@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Derived datasets (rebuilt from data/raw/ by src/build_dataset.py)
+data/df_all.csv
+data/df_all_corsi_subset.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.iml
